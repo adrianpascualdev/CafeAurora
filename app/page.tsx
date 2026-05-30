@@ -268,8 +268,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="reservas" className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:px-8">
-        <div className="min-w-0">
+      <section id="reservas" className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
+        <div className="max-w-3xl min-w-0">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#b15f2b]">Reservas</p>
           <h2 className="mt-4 text-4xl font-semibold sm:text-5xl">Guarda tu mesa.</h2>
           <p className="mt-5 text-lg leading-8 text-[#6f5546]">
@@ -277,7 +277,9 @@ export default function Home() {
             un backend o servicio de formularios cuando el proyecto lo necesite.
           </p>
         </div>
-        <ReservationForm />
+        <div className="mt-10">
+          <ReservationForm />
+        </div>
       </section>
 
       <section id="contacto" className="bg-[#fffaf2] py-20">

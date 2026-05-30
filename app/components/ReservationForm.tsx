@@ -102,7 +102,7 @@ export function ReservationForm() {
         onSubmit={handleSubmit}
         className="min-w-0 rounded-[2rem] border border-[#ead8bd] bg-[#fffaf2] p-5 shadow-xl shadow-[#8a5b36]/10 sm:p-8"
       >
-        <div className="grid min-w-0 gap-8 xl:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
+        <div className="grid min-w-0 gap-10 xl:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]">
           <section aria-labelledby="calendar-heading" className="min-w-0">
             <div className="flex items-end justify-between gap-4">
               <div>
@@ -116,7 +116,7 @@ export function ReservationForm() {
               <p className="hidden text-sm font-medium text-[#6f5546] sm:block">Junio 2026</p>
             </div>
 
-            <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6 xl:grid-cols-3">
               {reservationSlots.map((slot) => {
                 const isSelected = selectedDay.id === slot.id;
                 const isClosed = slot.times.length === 0;
@@ -127,7 +127,7 @@ export function ReservationForm() {
                     type="button"
                     disabled={isClosed}
                     onClick={() => selectDay(slot)}
-                    className={`min-h-32 rounded-2xl border p-4 text-left transition ${
+                    className={`min-h-32 rounded-2xl border p-4 text-left transition lg:min-h-28 xl:min-h-32 ${
                       isSelected
                         ? "border-[#b15f2b] bg-[#2b1b13] text-[#fff8ec] shadow-lg shadow-[#8a5b36]/20"
                         : "border-[#ead8bd] bg-white text-[#2b1b13] hover:border-[#d8a25e]"
@@ -153,7 +153,7 @@ export function ReservationForm() {
             <div className="mt-6">
               <p className="mb-3 text-sm font-semibold text-[#5f321d]">Horas disponibles</p>
               {selectedDay.times.length > 0 ? (
-                <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
+                <div className="grid grid-cols-3 gap-3 sm:grid-cols-5 lg:grid-cols-6 xl:grid-cols-5">
                   {selectedDay.times.map((time) => (
                     <button
                       key={time}

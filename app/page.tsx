@@ -101,7 +101,7 @@ const navLinks = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#fbf6ed] text-[#2b1b13]">
+    <main className="min-h-screen overflow-x-hidden bg-[#fbf6ed] text-[#2b1b13]">
       <header className="sticky top-0 z-50 border-b border-[#ead8bd]/80 bg-[#fbf6ed]/90 backdrop-blur-xl">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
           <a href="#inicio" className="text-lg font-semibold tracking-[0.16em] text-[#5f321d]">
@@ -162,15 +162,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="sobre-nosotros" className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
-        <div className="overflow-hidden rounded-[2rem] shadow-2xl shadow-[#8a5b36]/20">
+      <section id="sobre-nosotros" className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:px-8">
+        <div className="min-w-0 overflow-hidden rounded-[2rem] shadow-2xl shadow-[#8a5b36]/20">
           <img
             src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85"
             alt="Interior acogedor de una cafeteria moderna"
             className="h-full min-h-[360px] w-full object-cover"
           />
         </div>
-        <div className="flex flex-col justify-center">
+        <div className="min-w-0 flex flex-col justify-center">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#b15f2b]">Sobre nosotros</p>
           <h2 className="mt-4 text-4xl font-semibold text-[#2b1b13] sm:text-5xl">
             Artesanía, calma y producto bien elegido.
@@ -217,8 +217,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="horarios" className="mx-auto grid max-w-7xl gap-10 px-5 py-24 lg:grid-cols-[0.85fr_1.15fr] lg:px-8">
-        <div>
+      <section id="horarios" className="mx-auto grid max-w-7xl gap-10 px-5 py-24 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:px-8">
+        <div className="min-w-0">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#b15f2b]">Horarios</p>
           <h2 className="mt-4 text-4xl font-semibold sm:text-5xl">Abiertos para tu pausa favorita.</h2>
           <p className="mt-5 text-lg leading-8 text-[#6f5546]">
@@ -226,7 +226,7 @@ export default function Home() {
             preparar la semana con calma.
           </p>
         </div>
-        <div className="grid gap-4">
+        <div className="grid min-w-0 gap-4">
           {openingHours.map((slot) => (
             <div key={slot.day} className="flex flex-col justify-between gap-3 rounded-2xl border border-[#ead8bd] bg-[#fffaf2] p-6 shadow-sm sm:flex-row sm:items-center">
               <span className="text-xl font-semibold text-[#5f321d]">{slot.day}</span>
@@ -239,8 +239,8 @@ export default function Home() {
       </section>
 
       <section id="ubicacion" className="bg-[#efe1cb] py-24">
-        <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
-          <div className="flex flex-col justify-center">
+        <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:px-8">
+          <div className="min-w-0 flex flex-col justify-center">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#b15f2b]">Ubicación</p>
             <h2 className="mt-4 text-4xl font-semibold sm:text-5xl">En el corazon del barrio.</h2>
             <p className="mt-5 text-lg leading-8 text-[#6f5546]">
@@ -256,7 +256,7 @@ export default function Home() {
               Cómo llegar
             </a>
           </div>
-          <div className="overflow-hidden rounded-[2rem] border border-[#d5bd9c] bg-[#fff8ec] shadow-xl shadow-[#8a5b36]/20">
+          <div className="min-w-0 overflow-hidden rounded-[2rem] border border-[#d5bd9c] bg-[#fff8ec] shadow-xl shadow-[#8a5b36]/20">
             <iframe
               title="Mapa de Cafe Aurora"
               src="https://www.google.com/maps?q=Calle%20de%20la%20Aurora%2018%20Madrid&output=embed"
@@ -268,8 +268,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="reservas" className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-[0.8fr_1.2fr] lg:px-8">
-        <div>
+      <section id="reservas" className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:px-8">
+        <div className="min-w-0">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#b15f2b]">Reservas</p>
           <h2 className="mt-4 text-4xl font-semibold sm:text-5xl">Guarda tu mesa.</h2>
           <p className="mt-5 text-lg leading-8 text-[#6f5546]">

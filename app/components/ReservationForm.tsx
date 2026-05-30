@@ -100,10 +100,10 @@ export function ReservationForm() {
       )}
       <form
         onSubmit={handleSubmit}
-        className="rounded-[2rem] border border-[#ead8bd] bg-[#fffaf2] p-5 shadow-xl shadow-[#8a5b36]/10 sm:p-8"
+        className="min-w-0 rounded-[2rem] border border-[#ead8bd] bg-[#fffaf2] p-5 shadow-xl shadow-[#8a5b36]/10 sm:p-8"
       >
-        <div className="grid gap-8 xl:grid-cols-[0.95fr_1.05fr]">
-          <section aria-labelledby="calendar-heading">
+        <div className="grid min-w-0 gap-8 xl:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
+          <section aria-labelledby="calendar-heading" className="min-w-0">
             <div className="flex items-end justify-between gap-4">
               <div>
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#b15f2b]">
@@ -180,7 +180,7 @@ export function ReservationForm() {
             </div>
           </section>
 
-          <section aria-labelledby="details-heading">
+          <section aria-labelledby="details-heading" className="min-w-0">
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#b15f2b]">
               Paso 2
             </p>
@@ -212,8 +212,8 @@ export function ReservationForm() {
         />
         <input type="hidden" name="time" value={selectedTime} />
 
-        <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-[#ead8bd] bg-white p-4 sm:flex-row sm:items-center sm:justify-between">
-          <div>
+        <div className="mt-8 flex min-w-0 flex-col gap-4 rounded-2xl border border-[#ead8bd] bg-white p-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="min-w-0">
             <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#b15f2b]">
               Selección
             </p>
@@ -227,7 +227,7 @@ export function ReservationForm() {
             disabled={!selectedTime}
             className="rounded-full bg-[#b15f2b] px-6 py-3 font-semibold text-white shadow-lg shadow-[#b15f2b]/20 transition hover:bg-[#7a3f20] disabled:cursor-not-allowed disabled:bg-[#d8c1a1] disabled:text-[#6f5546] disabled:shadow-none"
           >
-          Enviar reserva
+            Enviar reserva
           </button>
         </div>
       </form>
